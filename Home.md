@@ -1,15 +1,19 @@
 ### Welcome to the G-Index Wiki
-**by [Shan.tk](https://github.com/tks18)**<br>
+***by [Shan.tk](https://github.com/tks18)***
 
+*Currently Under Construction*🚧.*Please Wait for Some Days for Full Wiki*
 ___
 #### Credits Section
-Design - [Aicirou](https://github.com/Aicirou)<br>
-Inspired From [Netflix](https://www.netflix.com/) xD 😂<br>
+*Design - [Aicirou](https://github.com/Aicirou)*<br>
+*Inspired From [Netflix](https://www.netflix.com/) xD* 😂<br>
 *Took Some Stuffs from [Alpha](https://github.com/LeeluPradhan) for setting up this Wiki, So Thanks !!*<br><br>
 ___
 
-This Wiki Covers the Following Stuffs:
+**Demo Site can be Seen Here - [Click Here](https://demo.gthu.workers.dev/)**
+
+*Here you will find everything you need to get your website up and running with this template*:
 * First Know what is a GIndex / Drive Index.
+* About this GIndex.
 * Versions of this GIndex and What to Use.
 * Some Basic Steps Before Setting Up Any G Index.
 * Features of This GIndex.
@@ -17,4 +21,6 @@ This Wiki Covers the Following Stuffs:
 * Customizations That You Can Do.
 * Updating and Upgrading to Latest Updates.<br>
 
-.....and Goes on.....
+*.....and Goes on.....*
+
+Navigate through the sidebar as you wish, and most of all, have fun! 😄
