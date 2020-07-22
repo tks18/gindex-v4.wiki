@@ -1,2 +1,0 @@
-Summa1
-Summa2
