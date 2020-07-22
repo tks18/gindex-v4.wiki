@@ -4,7 +4,7 @@
 ___
 ##### Credits Section
 Design - [Aicirou](https://github.com/Aicirou)<br>
-Inspired From [Netflix](https://www.netflix.com/) xD* 😂<br>
+Inspired From [Netflix](https://www.netflix.com/) xD 😂<br>
 Took Some Stuffs from [Alpha](https://github.com/LeeluPradhan), So Thanks !!*<br><br>
 ___
 
