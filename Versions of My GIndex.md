@@ -7,4 +7,5 @@ So Following Versions are Available for Users to Choose From:
     **Repo Link - [Here](https://github.com/tks18/gindex-v4-no-backend).**<br>
     **Note:** *This Requires Some Additional Setup Before Using it, that We Will Discuss in Next Step.*
 
-***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/about-my-gindex)***
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/about-my-gindex)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Basic-Steps)***
