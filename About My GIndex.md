@@ -1,3 +1,4 @@
 This GIndex is Based on **Vue.js**, a progressive framework for building user interfaces. Unlike other monolithic frameworks, Vue is designed from the ground up to be incrementally adoptable. The core library is focused on the view layer only, and is easy to pick up and integrate with other libraries or existing projects.
 
-***[Go Back](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex)***    ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Versions-of-My-GIndex)***
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Versions-of-My-GIndex)***
