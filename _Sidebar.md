@@ -1,0 +1,6 @@
+* [Home](https://github.com/tks18/gindex-v4/wiki)
+* [About G-Index](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex)
+  * [What is this ?](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#what-is-gd-index-)
+  * [How it Works ?](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#how-does-it-work-)
+  * [About CLoudflare Workers](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#cloudflare-workers-means-)
+  * [Some Insights on Workers](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#some-insight-about-cloudflare-workers)
