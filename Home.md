@@ -13,15 +13,16 @@ ___
 
 *Here you will find everything you need to get your website up and running with this template*:
 * First Know what is a GIndex / Drive Index.
-* About this GIndex.
+* About My GIndex.
 * Versions of this GIndex and What to Use.
 * Some Basic Steps Before Setting Up Any G Index.
 * Features of This GIndex.
 * Actual Setting Up of the GIndex.
-* Getting a Free Domain and Setting that up !.
+* Getting a Free Domain and Setting that up !
 * Configuring Cloudflare Workers to Route to the Domain.
 * Customizations That You Can Do.
 * Updating and Upgrading to Latest Updates.<br>
+* If you are Interested in Developing Your Own. Then Some Basic Steps before Starting.
 
 *.....and Goes on.....*
 
