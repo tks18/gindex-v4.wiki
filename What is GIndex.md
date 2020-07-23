@@ -29,4 +29,4 @@ The Cloudflare Workers runtime is carefully designed to defend against side chan
 
 To this end, Workers is designed to make it impossible for code to measure its own execution time locally. For example, the value returned by Date.now() is locked in place while code is executing. No other timers are provided. Moreover, we provide no access to concurrency (e.g. multi-threading), as it could allow attackers to construct ad hoc timers. These design choices cannot be introduced retroactively into other platforms - such as web browsers - because they remove APIs that existing applications depend on.
 
-***[Go Back](https://github.com/tks18/gindex-v4/wiki)***&bsp;&bsp;***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/about-my-gindex)***
+***[Go Back](https://github.com/tks18/gindex-v4/wiki)***  ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/about-my-gindex)***
