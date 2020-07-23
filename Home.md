@@ -4,9 +4,9 @@
 *Currently Under Construction*🚧.*Please Wait for Some Days for Full Wiki*
 ___
 #### Credits Section
-*Design - [Aicirou](https://github.com/Aicirou)*<br>
-*Inspired From [Netflix](https://www.netflix.com/) xD* 😂<br>
-*Took Some Stuffs from [Alpha](https://github.com/LeeluPradhan) for setting up this Wiki, So Thanks !!*<br><br>
+*Design - ***[Aicirou](https://github.com/Aicirou)****<br>
+*Inspired From ***[Netflix](https://www.netflix.com/)*** xD* 😂<br>
+*Took Some Stuffs from ***[Alpha](https://github.com/LeeluPradhan)*** for setting up this Wiki, So Thanks !!*<br><br>
 ___
 
 **Demo Site can be Seen Here - [Click Here](https://demo.gthu.workers.dev/)**
@@ -18,6 +18,8 @@ ___
 * Some Basic Steps Before Setting Up Any G Index.
 * Features of This GIndex.
 * Actual Setting Up of the GIndex.
+* Getting a Free Domain and Setting that up !.
+* Configuring Cloudflare Workers to Route to the Domain.
 * Customizations That You Can Do.
 * Updating and Upgrading to Latest Updates.<br>
 
