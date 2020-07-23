@@ -26,4 +26,6 @@ ___
 
 *.....and Goes on.....*
 
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex)***
+
 Navigate through the sidebar as you wish, and most of all, have fun! 😄
