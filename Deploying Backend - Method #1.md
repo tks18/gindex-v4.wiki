@@ -13,18 +13,24 @@
   * Open Cmd or Terminal as the Case maybe and Type the following
 
   ```js
-  npm i -g gindex-cli-tool
+  > npm i -g gindex-cli-tool
   ```
 
   * After Installing the Package, Enter the Following to Initialize the Tool and Check for all the Pre-requisites
 
   ```js
-  gdployer init
+  > gdployer init
   ```
 
   * After Performing all the Checks it give a Success Output.
   * Type in the Following to Login to Heroku Account from the CLI.
 
   ```js
-  heroku login
+  > heroku login
+  ```
+
+  * After Logging to Heroku Account, Type in the Following to Start Deployment Process.
+
+  ```js
+  > gdployer deploy
   ```
