@@ -1,5 +1,7 @@
 ## 1. Get Google Drive API Client ID and Client Secret:
 
+> **NOTICE**: Some education mailboxes may not be able to open the API. This is because the administrator does not have open permissions. You can use your own account to create the API.
+
   * **Enable Google Drive API for Your Account:**<br >
 
     * Here is the Link to Enable Drive API - [Click Here](https://console.developers.google.com/apis/api/drive.googleapis.com/overview?pli=1)
