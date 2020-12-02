@@ -13,3 +13,7 @@
   * [Get Client ID and Other Stuffs](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#1-get-google-drive-api-client-id-client-secret-and-refresh-token)
   * [Create Cloudflare A/c](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#2-create-a-cloudflare-account)
   * [Create Heroku A/c](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#3-create-a-heroku-account)
+* [Deploying Backend - Method 1](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)
+  * [Install Nodejs](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-the-latest-nodejs-version)
+  * [Install git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-latest-git-version)
+  * [Install gindex-cli-tool](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-the-g-index-cli-tool-from-command-line)
