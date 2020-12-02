@@ -1,6 +1,8 @@
-## 1. Get Google Drive API Client ID, Client Secret and Refresh Token:
+## 1. Get Google Drive API Client ID, Client Secret, Folder ID and Refresh Token:
+
 
 > **NOTICE**: Some education mailboxes may not be able to open the API. This is because the administrator does not have open permissions. You can use your own account to create the API.
+
 
   * **Enable Google Drive API for Your Account:**<br >
 
@@ -11,6 +13,7 @@
     * After Creating a New Project Enable the Drive Api.
 
   ![Enable Drive API](https://telegra.ph/file/7049f9b8172c109c08622.png)
+  
 
   * **Create an OAuth client ID:**<br >
 
@@ -23,6 +26,7 @@
     * Then you can see the client ID (client_id) and client secret (client_secret), copy and save it.
 
     ![Created Client](https://telegra.ph/file/f8f1298d5fe075216814f.png)
+
 
   * **Get refresh_token**<br >
 
