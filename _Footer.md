@@ -2,4 +2,4 @@ Is that documentation missing something? Isn't it clear enough? Help me improve 
 
 ---
 
-#### **Wiki Documented and Structured by - ___[Shan.tk](https://github.com/tks18)___**
+**Wiki Documented and Structured by - ___[Shan.tk](https://github.com/tks18)___**
