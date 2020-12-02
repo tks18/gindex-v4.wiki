@@ -9,5 +9,15 @@
     * If You Have not Created any Project in Google Developer Console or if This is Your First Time Setup, It will Ask You to Create a New Project.
 
     * After Creating a New Project Enable the Drive Api.
-    
+
   ![Enable Drive API](https://telegra.ph/file/7049f9b8172c109c08622.png)
+
+  * **Create an OAuth client ID:**<br >
+
+    * The first creation will allow you to configure the consent screen, fill in the application name and save it directly.
+
+    ![Create OAuth Client ID](https://telegra.ph/file/10ef6b1ed149539bae8a5.png)
+
+    * Select Desktop app (It may change when you visit here, please hit and try!)
+
+    * Then you can see the client ID (client_id) and client secret (client_secret), copy and save it.
