@@ -10,8 +10,6 @@
   * [Deciding the Version](https://github.com/tks18/gindex-v4/wiki/Basic-Steps#1-decide-which-version-you-need-)
   * [Pre-requisites](https://github.com/tks18/gindex-v4/wiki/Basic-Steps#2-following-are-required-before-setting-up)
   * [Deciding the Manner of Setup](https://github.com/tks18/gindex-v4/wiki/Basic-Steps#3-decide-how-you-are-going-to-deploy-)
-  * [Automatic Deployment Pre-requisites](https://github.com/tks18/gindex-v4/wiki/Basic-Steps#4-automatic-deployment-using-cli-tool-pre-requisites)
-  * [Manual Deployment Pre-requisites](https://github.com/tks18/gindex-v4/wiki/Basic-Steps#5-manual-deployment-pre-requisites)
 * [Setting Up the Index](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)
   * [Get Client ID and Other Stuffs](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#1-get-google-drive-api-client-id-client-secret-and-refresh-token)
   * [Create Cloudflare A/c](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#2-create-a-cloudflare-account)
