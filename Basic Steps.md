@@ -19,5 +19,5 @@ Before Actually Setting up Your GIndex, Please Decide the Following:
 **If You are Done with this, You can Go to Next Page for Setting up.**
 
 
-***[Go Back](https://github.com/tks18/gindex-v4/wiki/Versions-of-My-GIndex)***<br>
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/Features)***<br>
 ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***
