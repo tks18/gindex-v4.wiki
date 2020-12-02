@@ -12,7 +12,7 @@ Before Actually Setting up Your GIndex, Please Decide the Following:
   * [NodeJS Installed](https://nodejs.org/en/) **⚡ Required**
   * [Git Installed](https://git-scm.com/downloads) **⚡ Required**
   * [Cloudflare Account](https://workers.cloudflare.com/) **⚡ Required**
-  * [My Worker Source Code](https://github.com/tks18/gindex-v4/blob/dark-mode-0-1/vuejs/go2index/index.js) **⚡ Absolutely Required**
+  * [My Worker Source Code](https://github.com/tks18/gindex-v4/blob/dark-mode-0-1/worker/index.js) **⚡ Absolutely Required**
   * [Heroku Account](https://heroku.com/) **⚡ Required**
 
 
