@@ -13,7 +13,7 @@
     * After Creating a New Project Enable the Drive Api.
 
   ![Enable Drive API](https://telegra.ph/file/7049f9b8172c109c08622.png)
-  
+
 
   * **Create an OAuth client ID:**<br >
 
@@ -40,3 +40,9 @@
     * In the browser, you may encounter the prompt in the figure below, this is because the API was created by us and has not been verified by Google.
 
     ![Rclone Config 3](https://telegra.ph/file/ebc2ccdb7ce3b14c3ba5b.png)
+
+  * **Get root directory ID (root)**<br >
+
+    * The root directory here refers to the root directory displayed by G-Index, which can be any directory in your network disk. Open the network disk to locate a directory or shared directory, the code at the end of the URL in the address bar is the directory ID. If the personal network disk parameter is left blank, it is the root directory of the network disk.
+
+    * ***Example: https://drive.google.com/drive/u/1/folders/###########XYZ***
