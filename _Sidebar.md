@@ -17,3 +17,4 @@
   * [Install Nodejs](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-the-latest-nodejs-version)
   * [Install git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-latest-git-version)
   * [Install gindex-cli-tool](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-the-g-index-cli-tool-from-command-line)
+  * [Deploy the Backend](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#deploy-the-backend)
