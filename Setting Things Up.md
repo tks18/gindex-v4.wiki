@@ -46,5 +46,5 @@
     * The root directory here refers to the root directory displayed by G-Index, which can be any directory in your network disk. Open the network disk to locate a directory or shared directory, the code at the end of the URL in the address bar is the directory ID. If the personal network disk parameter is left blank, it is the root directory of the network disk.
 
     ```
-    Example: `https://drive.google.com/drive/u/1/folders/###########XYZ
+    Example: https://drive.google.com/drive/u/1/folders/###########XYZ
     ```
