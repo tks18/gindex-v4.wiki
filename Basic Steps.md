@@ -15,11 +15,6 @@ Before Actually Setting up Your GIndex, Please Decide the Following:
   * [My Worker Source Code](https://github.com/tks18/gindex-v4/blob/dark-mode-0-1/vuejs/go2index/index.js) **⚡ Absolutely Required**
   * [Heroku Account](https://heroku.com/) **⚡ Required**
 
-## 3. Decide How you are Going to Deploy ?
-
-  Ultimate Google Drive Index can be Deployed in 2 Ways:
-   * Automatically using [gindex-cli-tool](https://www.npmjs.com/package/gindex-cli-tool)
-   * Manually
 
 **If You are Done with this, You can Go to Next Page for Setting up.**
 
