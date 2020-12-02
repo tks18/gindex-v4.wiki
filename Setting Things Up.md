@@ -32,3 +32,7 @@
 
     ![Rclone Config](https://telegra.ph/file/36ce291b887038e99af00.jpg)
     ![Rclone Config 2](https://telegra.ph/file/e33b343a0258b5bca9e5d.jpg)
+
+    * In the browser, you may encounter the prompt in the figure below, this is because the API was created by us and has not been verified by Google.
+
+    ![Rclone Config 3](https://telegra.ph/file/ebc2ccdb7ce3b14c3ba5b.png)
