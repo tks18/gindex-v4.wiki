@@ -29,8 +29,14 @@
   > heroku login
   ```
 
-  * After Logging to Heroku Account, Type in the Following to Start Deployment Process.
+## Deploy the Backend:
+
+
+  * Type in the Following to Start Deployment Process.
 
   ```js
   > gdployer deploy
   ```
+
+  * Follow the On-screen Instructions to Deploy the Backend.
+  * Enter a unique app name when Prompted. This will come before herokuapp.com, `Example: https://sample.herokuapp.com`
