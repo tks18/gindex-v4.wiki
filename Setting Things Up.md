@@ -1,4 +1,4 @@
-## 1. Get Google Drive API Client ID and Client Secret:
+## 1. Get Google Drive API Client ID, Client Secret and Refresh Token:
 
 > **NOTICE**: Some education mailboxes may not be able to open the API. This is because the administrator does not have open permissions. You can use your own account to create the API.
 
@@ -23,3 +23,11 @@
     * Then you can see the client ID (client_id) and client secret (client_secret), copy and save it.
 
     ![Created Client](https://telegra.ph/file/f8f1298d5fe075216814f.png)
+
+  * **Get refresh_token**<br >
+
+    * [Install Rclone](https://rclone.org/downloads/)
+
+    * Enter the `rclone config` command, the following message will appear, please follow as shown.
+
+    ![Rclone Config](https://telegra.ph/file/36ce291b887038e99af00.jpg)
