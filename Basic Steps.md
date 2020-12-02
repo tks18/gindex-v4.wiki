@@ -34,3 +34,4 @@ Before Actually Setting up Your GIndex, Please Decide the Following:
   There are no Pre-requisites Specific for Manual Deployment, A Desktop or Lap with Browser Installed is the Only Pre-requisite. xD LOL 😆
 
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Versions-of-My-GIndex)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***
