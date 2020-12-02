@@ -31,3 +31,4 @@
     * Enter the `rclone config` command, the following message will appear, please follow as shown.
 
     ![Rclone Config](https://telegra.ph/file/36ce291b887038e99af00.jpg)
+    ![Rclone Config 2](https://telegra.ph/file/e33b343a0258b5bca9e5d.jpg)
