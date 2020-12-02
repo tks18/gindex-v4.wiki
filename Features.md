@@ -35,7 +35,7 @@
 
 ## How it works ?
 
-  *Integration of cloudflare workers and heroku backend makes complete package, this guide will be divided in 3 parts: BACKEND, FRONTEND and NO BACKEND. Frontend is hosted on cloudflare workers and backend is hosted on heroku.*
+  *Integration of cloudflare workers and heroku backend makes complete package, Frontend is hosted on cloudflare workers and backend is hosted on heroku.*
 
   ***[Go Back](https://github.com/tks18/gindex-v4/wiki/about-my-gindex)***<br>
   ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Basic-Steps)***

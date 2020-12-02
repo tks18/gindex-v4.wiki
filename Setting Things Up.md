@@ -48,3 +48,14 @@
     ```
     Example: https://drive.google.com/drive/u/1/folders/###########XYZ
     ```
+
+## 2. Create a Cloudflare Account
+
+  *[Click Here](https://www.cloudflare.com/) to Create a Cloudflare Account*
+
+## 3. Create a Heroku account
+
+  *[Click Here](https://heroku.com) to create a Heroku Account*
+
+
+***It Looks like You have Completed all the Setting Ups Required for Deploying this G-Index***
