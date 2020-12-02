@@ -21,3 +21,5 @@
     * Select Desktop app (It may change when you visit here, please hit and try!)
 
     * Then you can see the client ID (client_id) and client secret (client_secret), copy and save it.
+
+    ![Created Client](https://telegra.ph/file/f8f1298d5fe075216814f.png)
