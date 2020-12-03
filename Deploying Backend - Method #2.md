@@ -14,15 +14,15 @@
 
     * *Set the Username (Replace Yours with the Example)*
 
-  ```js
-  > git config --global user.name "FIRST_NAME LAST_NAME"
-  ```
+    ```js
+    > git config --global user.name "FIRST_NAME LAST_NAME"
+    ```
 
     * *Set the Email (Replace Yours with the Example)*
-    
-  ```js
-  > git config --global user.email "MY_NAME@example.com"
-  ```  
+
+    ```js
+    > git config --global user.email "MY_NAME@example.com"
+    ```  
 
 ## Install Heroku CLI:
 
