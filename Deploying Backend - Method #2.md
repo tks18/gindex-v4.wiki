@@ -75,6 +75,37 @@
     > git commit -m "Upload Backend for Deployment"
     ```
 
+## Login to Heroku CLI:
+
+  * Every Commands below Should also be in the Same Folder.
+  * After the Above Step, login in to Heroku:
+
+  ```js
+  > heroku login
+  ```
+
+## Create Heroku App:
+
+  * Create a Heroku app in the Browser Logging into their Website.
+  * Enter a unique app name when Prompted. This will come before herokuapp.com, `Example: https://sample.herokuapp.com`
+
+## Deploy the Backend:
+
+  * Go back to same Folder in which git was Initialized and open cmd/terminal/powershell.
+  * Enter the Following Commands:
+    * Set the Git for Your Heroku App (Replace with Your App name in the Command):
+
+    ```js
+    > heroku git:remote -a YOUR-APP-NAME
+    ```
+
+    * Use Git to Push the Backend to Heroku:
+
+    ```js
+    > git push heroku master
+    ```
+
+
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
 ***[Automatic Deployment of Backend Method](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)***<br>
 ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/configuring-variables-for-backend)***
