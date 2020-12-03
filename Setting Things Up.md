@@ -58,4 +58,12 @@
   *[Click Here](https://heroku.com) to create a Heroku Account*
 
 
-***It Looks like You have Completed all the Setting Ups Required for Deploying this G-Index***
+***It Looks like You have Completed all the Setting Ups Required for Deploying this G-Index. Now You Have Two Ways for Deploying the Backend which is as Follows. Select Whichever that is Easy for You.***
+
+* *Method 1 - Using My Cli Deployer Tool - [Click Here](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)*
+* *Method 2 - Using Git and Heroku CLI - [Click Here](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232)*
+
+<br ><br >
+
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/Basic-Steps)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)***
