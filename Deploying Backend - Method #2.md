@@ -13,10 +13,13 @@
   * Before Using Git, You have to Configure the Git username and email from which it should Commit the Changes, Which can be Done by:
 
     * *Set the Username (Replace Yours with the Example)*
+
   ```js
   > git config --global user.name "FIRST_NAME LAST_NAME"
   ```
+
     * *Set the Email (Replace Yours with the Example)*
+    
   ```js
   > git config --global user.email "MY_NAME@example.com"
   ```  
