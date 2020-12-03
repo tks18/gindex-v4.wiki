@@ -105,7 +105,7 @@
     > git push heroku master
     ```
 
-<br /><br /><br />
+<br /><br />
 ***If You see the Build Process then You Have Successfully Deployed the Backend Code to Heroku. Next Step is to Configure Environment Variables***
 
 
