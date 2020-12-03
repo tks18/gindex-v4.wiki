@@ -24,3 +24,5 @@
   * [Install git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#install-latest-git-version)
   * [Configure Git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#configure-git)
   * [Install Heroku Cli](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#install-heroku-cli)
+  * [Download the Backend Zip](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#get-the-latest-package-of-backend-server)
+  * [Initialize with Git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#extract-the-zip-and-initialize-the-repo-with-git)
