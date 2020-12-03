@@ -40,4 +40,9 @@
 
   * Follow the On-screen Instructions to Deploy the Backend.
   * Enter a unique app name when Prompted. This will come before herokuapp.com, `Example: https://sample.herokuapp.com`
-  * [Click here for Help Related to All the Environment Variables that needs to be setted up.](https://github.com/tks18/gindex-v4/wiki/backend-envirnment-variables). 
+  * [Click here for Help Related to All the Environment Variables that needs to be setted up.](https://github.com/tks18/gindex-v4/wiki/backend-envirnment-variables).
+
+
+  ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
+  ***[Manual Deployment of Backend](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232)***
+  ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/configuring-variables-for-backend)***
