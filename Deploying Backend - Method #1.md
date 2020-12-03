@@ -2,11 +2,24 @@
 
 ## Install the Latest Nodejs Version:
 
-  [Click Here](https://nodejs.org/en/) to Download the Latest Nodejs Version.
+  * [Click Here](https://nodejs.org/en/) to Download the Latest Nodejs Version.
 
 ## Install Latest Git Version:
 
-  [Click Here](https://git-scm.com/downloads) to Download the Latest Git Version.
+  * [Click Here](https://git-scm.com/downloads) to Download the Latest Git Version.
+
+## Configure Git:
+
+  * Before Using Git, You have to Configure the Git username and email from which it should Commit the Changes, Which can be Done by:
+
+    * *Set the Username (Replace Yours with the Example)*
+  ```js
+  > git config --global user.name "FIRST_NAME LAST_NAME"
+  ```
+    * *Set the Email (Replace Yours with the Example)*
+  ```js
+  > git config --global user.email "MY_NAME@example.com"
+  ```  
 
 ## Install the G-Index CLI Tool from Command Line:
 

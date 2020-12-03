@@ -18,3 +18,7 @@
   * [Install git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-latest-git-version)
   * [Install gindex-cli-tool](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-the-g-index-cli-tool-from-command-line)
   * [Deploy the Backend](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#deploy-the-backend)
+* [Deploying Backend - Method 2](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232)
+  * [Install Nodejs](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#install-the-latest-nodejs-version)
+  * [Install git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#install-latest-git-version)
+  * [Install Heroku Cli](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#install-heroku-cli)

@@ -2,31 +2,56 @@
 
 ## Install the Latest Nodejs Version:
 
-  [Click Here](https://nodejs.org/en/) to Download the Latest Nodejs Version.
+  * [Click Here](https://nodejs.org/en/) to Download the Latest Nodejs Version.
 
 ## Install Latest Git Version:
 
-  [Click Here](https://git-scm.com/downloads) to Download the Latest Git Version.
+  * [Click Here](https://git-scm.com/downloads) to Download the Latest Git Version.
+
+## Configure Git:
+
+  * Before Using Git, You have to Configure the Git username and email from which it should Commit the Changes, Which can be Done by:
+
+    * *Set the Username (Replace Yours with the Example)*
+  ```js
+  > git config --global user.name "FIRST_NAME LAST_NAME"
+  ```
+    * *Set the Email (Replace Yours with the Example)*
+  ```js
+  > git config --global user.email "MY_NAME@example.com"
+  ```  
 
 ## Install Heroku CLI:
 
-  Install the Latest Heroku CLI Version by Clicking Below:
-  * [Windows - 64 bit](https://cli-assets.heroku.com/heroku-x64.exe)
-  * [Windows - 32 bit](https://cli-assets.heroku.com/heroku-x86.exe)
-  * For MacOs:
-  ```js
-  > brew tap heroku/brew && brew install heroku
-  ```
-  * For Linux:
-  ```js
-  > sudo snap install --classic heroku
-  ```
+  * Install the Latest Heroku CLI Version by Clicking Below:
+    * [Windows - 64 bit](https://cli-assets.heroku.com/heroku-x64.exe)
+    * [Windows - 32 bit](https://cli-assets.heroku.com/heroku-x86.exe)
+    * For MacOs:
+    ```js
+    > brew tap heroku/brew && brew install heroku
+    ```
+    * For Linux:
+    ```js
+    > sudo snap install --classic heroku
+    ```
 
-  ***(or)***
+    ***(or)***
 
-  ```js
-  > npm install -g heroku
-  ```
+    ```js
+    > npm install -g heroku
+    ```
+
+## Get the Latest Package of Backend Server:
+
+  * You have to Download the Latest Backend Server Zip from my [Repo](https://github.com/tks18/gindex-v4). You can find the Latest Releases of the Backend [Here](https://github.com/tks18/gindex-v4/releases). Backend Releases will be Tagged as *backend-v.v.v*
+
+  * Current Latest Backend Version - [backend-v2.2.4](https://github.com/tks18/gindex-v4/releases/tag/backend-v2.2.4).
+
+  * Download the Zip from the Assets.
+
+## Extract the Zip and Git Init:
+
+  * After Downloading the Zip, Extract the Zip to a Location. Open Terminal/cmd/powershell in that folder where You have Extracted
 
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
 ***[Automatic Deployment of Backend Method](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)***<br>
