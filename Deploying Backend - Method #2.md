@@ -46,15 +46,34 @@
 
 ## Get the Latest Package of Backend Server:
 
-  * You have to Download the Latest Backend Server Zip from my [Repo](https://github.com/tks18/gindex-v4). You can find the Latest Releases of the Backend [Here](https://github.com/tks18/gindex-v4/releases). Backend Releases will be Tagged as *backend-v.v.v*
+  * You have to Download the Latest Backend Server Zip from my [Repo](https://github.com/tks18/gindex-v4). You can find the Latest Releases of the Backend [Here](https://github.com/tks18/gindex-v4/releases). Backend Releases will be Tagged as *"backend-V.V.V"*
 
   * Current Latest Backend Version - [backend-v2.2.4](https://github.com/tks18/gindex-v4/releases/tag/backend-v2.2.4).
 
   * Download the Zip from the Assets.
 
-## Extract the Zip and Git Init:
+## Extract the Zip and Initialize the Repo with git:
 
-  * After Downloading the Zip, Extract the Zip to a Location. Open Terminal/cmd/powershell in that folder where You have Extracted
+  * After Downloading the Zip, Extract the Zip to a Location. Open Terminal/cmd/powershell in that folder where You have Extracted.
+
+  * Type the Following Commands:
+    * Initialize the Folder with Git:
+
+    ```js
+    > git init
+    ```
+
+    * Add the Files for Staging Area:
+
+    ```js
+    > git add .
+    ```
+
+    * Commit those Changes:
+
+    ```js
+    > git commit -m "Upload Backend for Deployment"
+    ```
 
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
 ***[Automatic Deployment of Backend Method](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)***<br>
