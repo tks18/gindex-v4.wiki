@@ -14,18 +14,18 @@
   * [Windows - 64 bit](https://cli-assets.heroku.com/heroku-x64.exe)
   * [Windows - 32 bit](https://cli-assets.heroku.com/heroku-x86.exe)
   * For MacOs:
-    ```js
-    brew tap heroku/brew && brew install heroku
-    ```
+  ```js
+  > brew tap heroku/brew && brew install heroku
+  ```
   * For Linux:
-    ```js
-    sudo snap install --classic heroku
-    ```
+  ```js
+  > sudo snap install --classic heroku
+  ```
 
   ***(or)***
 
   ```js
-  npm install -g heroku
+  > npm install -g heroku
   ```
 
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
