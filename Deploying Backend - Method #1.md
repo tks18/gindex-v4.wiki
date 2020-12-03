@@ -59,7 +59,7 @@
   * [Click here for Help Related to All the Environment Variables that needs to be setted up.](https://github.com/tks18/gindex-v4/wiki/backend-envirnment-variables).
 
 <br /><br />
-***If You see the Build Process then You Have Successfully Deployed the Backend Code to Heroku. Next Step is to Configure Environment Variables***
+***If You see the Build Process then You Have Successfully Deployed the Backend Code to Heroku. Next Step is to Configure Environment Variables. Go to Next Page for Configuring It.***
 
   ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
   ***[Manual Deployment of Backend](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232)***<br>
