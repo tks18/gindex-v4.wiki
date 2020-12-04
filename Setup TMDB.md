@@ -37,3 +37,8 @@
   * Copy API key (v3 auth)
 
   * We need this Token to be Configured in the Variables.
+
+<br />
+
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)***

@@ -16,6 +16,8 @@
   * [Create a SMTP Account](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#4-create-a-mail-account)
   * [Create a Mongodb Account](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#5-create-a-mongodb-account)
   * [Setup Your MongoDB](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up#6-setup-your-mongo-database)
+* [Setup Tmdb Account](https://github.com/tks18/gindex-v4/wiki/Setup-TMDB)
+  * [Get the API Key](https://github.com/tks18/gindex-v4/wiki/Setup-TMDB#how-to-get-tmdb-api)
 * [Deploying Backend - Method 1](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)
   * [Install Nodejs](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-the-latest-nodejs-version)
   * [Install git](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231#install-latest-git-version)

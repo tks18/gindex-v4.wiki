@@ -111,4 +111,4 @@
 <br ><br >
 
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Basic-Steps)***<br>
-***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)***
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Setup-TMDB)***
