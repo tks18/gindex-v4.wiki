@@ -103,8 +103,7 @@
 
   * Take note of the Connection String after making the Above Changes, this will be used to setup Backend Environment Variables.
 
-
-<br >
+<br />
 ***It Looks like You have Completed all the Setting Ups Required for Deploying this G-Index. Now You Have Two Ways for Deploying the Backend which is as Follows. Select Whichever that is Easy for You.***
 
 * *Method 1 - Using My Cli Deployer Tool - [Click Here](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)*
