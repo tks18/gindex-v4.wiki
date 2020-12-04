@@ -16,3 +16,5 @@
   * In case You have Used my gindex-cli-tool, You don't have to worry about this, since everything will be taken care by the tool. You have to enter only the variable values.
 
 ## Variables to be Configured:
+
+  1. 

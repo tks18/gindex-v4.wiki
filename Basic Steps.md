@@ -14,6 +14,8 @@ Before Actually Setting up Your GIndex, Please Decide the Following:
   * [Cloudflare Account](https://workers.cloudflare.com/) **⚡ Required**
   * [My Worker Source Code](https://github.com/tks18/gindex-v4/blob/dark-mode-0-1/worker/index.js) **⚡ Absolutely Required**
   * [Heroku Account](https://heroku.com/) **⚡ Required**
+  * SMTP Mail Account - [Click here for all the Available Providers](https://nodemailer.com/smtp/well-known/)
+  * [MongoDB Account](https://www.mongodb.com/)
 
 
 **If You are Done with this, You can Go to Next Page for Setting up.**

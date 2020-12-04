@@ -57,7 +57,54 @@
 
   *[Click Here](https://heroku.com) to create a Heroku Account*
 
+## 4. Create a Mail Account
 
+  * [Click here for all the Available Providers](https://nodemailer.com/smtp/well-known/).
+
+  * Create a Account in any of the Above Mail Providers.
+
+  * We need its SMTP Configuration, for that google search by `MAIL-PROVIDER-NAME smtp config` for getting its SMTP Configuration. We need the Following Configs:
+    * SMTP Address
+    * Port Number
+    * Your username / emailid
+    * Your email Password
+
+## 5. Create a Mongodb account
+
+  * [Click here](https://www.mongodb.com/) for Creating a MongoDB Account, with which we will be Hosting the Database for Our website for Storing User Information and Security Stuffs.
+
+## 6. Setup Your Mongo Database
+
+  * After Creating a Mongodb Account, create a new cluster in Atlas with default settings.
+
+  ![Mongodb Clust](https://telegra.ph/file/ffa1c3c28878354c44ff9.png)
+
+  * Click on connect.
+
+  * Put 0.0.0.0 in IP and create a admin user and remember the password it will be used in next step.
+
+  * On next step, choose Connect your application and then following screen will come:
+
+  ![Mongodb Clust](https://telegra.ph/file/e5094cd9716b0d42caf16.png)
+
+  * Here node.js version can be any and hence in my case I selected 2.2.12 or later as it was working smooth on local setup.
+
+  * Copy the connection string
+
+  ![Mongo Connect](https://telegra.ph/file/042c25c2e7df7b6f647f4.png)
+
+  * Change 2 parameters here, <password> with the password you entered in previous step and <dbname> with any name you like for example myusers
+
+  * Do not use special characters in dbname!
+
+  * remove <> and replace all the stuff with your input.
+
+  ![Mongodb Setup](https://telegra.ph/file/714c7545f23cf077ec013.png)
+
+  * Take note of the Connection String after making the Above Changes, this will be used to setup Backend Environment Variables.
+
+
+<br >
 ***It Looks like You have Completed all the Setting Ups Required for Deploying this G-Index. Now You Have Two Ways for Deploying the Backend which is as Follows. Select Whichever that is Easy for You.***
 
 * *Method 1 - Using My Cli Deployer Tool - [Click Here](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%231)*
