@@ -29,3 +29,4 @@
   * [Login to Heroku CLI](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#login-to-heroku-cli)
   * [Create Heroku App](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#create-heroku-app)
   * [Deploy Backend](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#deploy-the-backend)
+* [Configure Backend Environment Variables](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend)
