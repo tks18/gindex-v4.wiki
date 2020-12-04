@@ -30,3 +30,5 @@
   * [Create Heroku App](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#create-heroku-app)
   * [Deploy Backend](https://github.com/tks18/gindex-v4/wiki/Deploying-Backend---Method-%232#deploy-the-backend)
 * [Configure Backend Environment Variables](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend)
+  * [Special Steps Incase of Manual Depl.](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend#special-steps-if-you-have-deployed-using-method-2-ie-manually-using-git-and-heroku)
+  * [Variables to be Configured](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend#variables-to-be-configured)
