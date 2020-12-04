@@ -16,6 +16,7 @@ Before Actually Setting up Your GIndex, Please Decide the Following:
   * [Heroku Account](https://heroku.com/) **⚡ Required**
   * SMTP Mail Account - [Click here for all the Available Providers](https://nodemailer.com/smtp/well-known/) **⚡ Required**
   * [MongoDB Account](https://www.mongodb.com/) **⚡ Required**
+  * [A TMDB Account](https://www.themoviedb.org/signup) **Optional**
 
 
 **If You are Done with this, You can Go to Next Page for Setting up.**
