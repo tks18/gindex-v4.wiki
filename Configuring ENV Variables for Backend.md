@@ -117,3 +117,25 @@
     * URL's Should Contain http / https and Should not Contain a trailing / at the end.
 
     ![https://telegra.ph/file/5d5c7a94720023e525b35.png](https://telegra.ph/file/5d5c7a94720023e525b35.png)
+
+  * **FRONTENDSITENAME**:
+
+    * Name it anything as per your choice for example: MyIndex
+
+    * This will show in automated e-mail templates.
+
+    ![https://telegra.ph/file/c18394ca87f26498e330f.png](https://telegra.ph/file/c18394ca87f26498e330f.png)
+
+  * **TOKENSECRET**:
+
+    * It can be anything randomly generated. This will be Used to Issue JSON Web Tokens and Verify it. Recommended to Have Minimum 15 to 20 Characters. That will be Safe.
+
+    * Use https://passwordsgenerator.net for generating long string.
+
+    ![https://telegra.ph/file/7636ce96549c69964b0f5.png](https://telegra.ph/file/7636ce96549c69964b0f5.png)
+
+
+**That's it Regarding Configuring Variables for Backend. After all this, It should be Up and Running**
+
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Basic-Steps)***
