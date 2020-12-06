@@ -105,3 +105,15 @@
   * **TMDBAPI**:
 
     * This will be used to render Movies/TV Series posters and information.
+
+    * Get the API Key from [this Step](https://github.com/tks18/gindex-v4/wiki/Setup-TMDB)
+
+  * **FRONTENDURL**:
+
+    * This will be front end URL, if you wish you can GA domain or just stuck with workers domain, You can visit here to create a worker on cloudflare and get a free .ga domain!
+
+    * Multiple URL's Can be Given by Putting a , Example: `https://sample1.com,https://sample2.com`
+
+    * URL's Should Contain http / https and Should not Contain a trailing / at the end.
+
+    ![https://telegra.ph/file/5d5c7a94720023e525b35.png](https://telegra.ph/file/5d5c7a94720023e525b35.png)
