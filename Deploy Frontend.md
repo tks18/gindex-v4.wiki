@@ -2,16 +2,27 @@
 
 **You need to Setup Cloudflare Account and get the Rclone Config from this [Step](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up).**
 
+## Setup Cloudflare Workers for Deployment
 
-## Get the Worker:
+  * Log in to [Cloudflare](https://www.cloudflare.com/) and click Workers on the right.
+
+  ![https://telegra.ph/file/b48d439a4e7b69c2099b1.png](https://telegra.ph/file/b48d439a4e7b69c2099b1.png)
+
+  * Create a new Workers subdomain.
+
+  * ***It cannot be changed in the future, so don't fill in randomly.***
+
+  ![https://telegra.ph/file/84d2618e4316d2fb1eb48.png](https://telegra.ph/file/84d2618e4316d2fb1eb48.png)
+
+## Get the Worker Code
 
   * You can go to my [Repo](https://github.com/tks18/gindex-v4/blob/master/worker/index.js) for the Worker Code.
 
-## Details Required to be Filled:
+## Details Required to be Filled in worker Code
 
   ![https://i.ibb.co/4W10Dnm/carbon.png](https://i.ibb.co/4W10Dnm/carbon.png)
 
-  * **Sitename**:
+  * **sitename**:
 
     * Enter a Suitable Site name, This will be Displayed in Footer, Headers, etc..
 
@@ -113,3 +124,18 @@
       * Enter a Suitable Root Name, that will be  displayed in Various Places.
 
       * This can be Anything.
+
+
+***That's all the Required Details to be Filled to get the Worker up and Running, Various Customizations are Available, Which We will Fill it after Deploying the Frontend to Worker.***
+
+## Deploy the Code:
+
+  * Click to Create a Worker create a new worker
+
+  ![https://telegra.ph/file/4431798e2a759fe9bc2df.png](https://telegra.ph/file/4431798e2a759fe9bc2df.png)
+
+  * Clear the content in the input box, paste the modified G-Index code, and then you can double-click the domain name to modify in the upper left corner, and then click Save and Deploy.
+
+  ![https://telegra.ph/file/bd58997e71df81d3eb494.png](https://telegra.ph/file/bd58997e71df81d3eb494.png)
+
+  * The last `****.workers.dev` thing you get is your G-Index address, example `https://g-d.rive.workers.dev`
