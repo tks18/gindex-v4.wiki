@@ -1,6 +1,6 @@
 * [Home](https://github.com/tks18/gindex-v4/wiki)
 <details>
-  <summmary>* [About G-Index](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex)</summary>
+  <summary>* [About G-Index](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex)</summary>
     * [What is this ?](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#what-is-gd-index-)
     * [How it Works ?](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#how-does-it-work-)
     * [About Cloudflare Workers](https://github.com/tks18/gindex-v4/wiki/What-is-GIndex#cloudflare-workers-means-)
