@@ -125,9 +125,6 @@
 
       * This can be Anything.
 
-
-***That's all the Required Details to be Filled to get the Worker up and Running, Various Customizations are Available, Which We will Fill it after Deploying the Frontend to Worker.***
-
 ## Deploy the Code:
 
   * Click to Create a Worker create a new worker
@@ -139,6 +136,9 @@
   ![https://telegra.ph/file/bd58997e71df81d3eb494.png](https://telegra.ph/file/bd58997e71df81d3eb494.png)
 
   * The last `****.workers.dev` thing you get is your G-Index address, example `https://g-d.rive.workers.dev`
+
+
+***That's all the Required Details to be Filled to get the Worker up and Running, Various Customizations are Available, Which We will Fill it after Deploying the Frontend to Worker.***
 
 <br>
 
