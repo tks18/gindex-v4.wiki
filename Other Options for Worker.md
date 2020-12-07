@@ -29,3 +29,9 @@
     * Should be a Boolean Value.
 
     * If true Give a Image Link in **footer_logo_link** Option.
+
+
+<br />
+
+***[Go Back](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend)***<br>
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend)***

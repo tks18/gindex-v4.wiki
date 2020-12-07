@@ -143,4 +143,4 @@
 <br>
 
   ***[Go Back](https://github.com/tks18/gindex-v4/wiki/configuring-variables-for-backend)***<br>
-  ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend)***
+  ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Other-Options-for-Worker)***
