@@ -42,3 +42,4 @@
   * [Get the Worker Code](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#get-the-worker-code)
   * [Details to be Filled](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#details-required-to-be-filled-in-worker-code)
   * [Deploy the Code](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#deploy-the-code)
+* [Other Customizations to Worker code](https://github.com/tks18/gindex-v4/wiki/Other-Options-for-Worker)
