@@ -37,3 +37,7 @@
 * [Configure Backend Environment Variables](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend)
   * [Special Steps Incase of Manual Depl.](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend#special-steps-if-you-have-deployed-using-method-2-ie-manually-using-git-and-heroku)
   * [Variables to be Configured](https://github.com/tks18/gindex-v4/wiki/configuring-env-variables-for-backend#variables-to-be-configured)
+* [Deploy Frontend](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend)
+  * [Setup Cloudflare Workers](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#setup-cloudflare-workers-for-deployment)
+  * [Get the Worker Code](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#get-the-worker-code)
+  * [Details to be Filled](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#details-required-to-be-filled-in-worker-code)
