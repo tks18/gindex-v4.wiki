@@ -45,3 +45,6 @@
 * [Other Customizations to Worker code](https://github.com/tks18/gindex-v4/wiki/Other-Options-for-Worker)
 * [Get a Custom Domain](https://github.com/tks18/gindex-v4/wiki/Get-Custom-Domain)
   * [Free Domain in Freenom](https://github.com/tks18/gindex-v4/wiki/Get-Custom-Domain#how-to-get-a-freenom-domain-)
+* [Setup Custom Domain for Worker](https://github.com/tks18/gindex-v4/wiki/Setup-Custom-Domain-for-Your-Worker)
+  * [Setup Cloudflare](https://github.com/tks18/gindex-v4/wiki/Setup-Custom-Domain-for-Your-Worker#setup-the-custom-domain-in-cloudflare)
+  * [Route Your Worker](https://github.com/tks18/gindex-v4/wiki/Setup-Custom-Domain-for-Your-Worker#setup-the-custom-domain-in-cloudflare)
