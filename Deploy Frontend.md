@@ -84,4 +84,32 @@
 
     * Example: `https://sample.herokuapp.com`
 
-    * **Note**: Do put (http / https) in the URL and do no Put a Trailing / at the end of the Url. 
+    * **Note**: Do put (http / https) in the URL and do no Put a Trailing / at the end of the Url.
+
+  * **client_secret**:
+
+    * Enter the Client Secret that you got from the Rclone Config
+
+    * If not Setted up, Go to [here](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)
+
+  * **refresh_token**:
+
+    * Enter the Refresh Token that you got from the Rclone Config
+
+    * If not Setted up, Go to [here](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)
+
+  * **roots**:
+
+    * Here You will Fill the Details Regarding you Folder / root in Google Drive.
+
+    * **id**:
+
+      * The root directory here refers to the root directory displayed by G-Index, which can be any directory in your network disk. Open the network disk to locate a directory or shared directory, the code at the end of the URL in the address bar is the directory ID. If the personal network disk parameter is left blank, it is the root directory of the network disk.
+
+      * Example: `https://drive.google.com/drive/u/1/folders/###########XYZ`
+
+    * **name**:
+
+      * Enter a Suitable Root Name, that will be  displayed in Various Places.
+
+      * This can be Anything.
