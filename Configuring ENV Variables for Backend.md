@@ -138,4 +138,4 @@
 **That's it Regarding Configuring Variables for Backend. After all this, It should be Up and Running**
 
 ***[Go Back](https://github.com/tks18/gindex-v4/wiki/Setting-Things-Up)***<br>
-***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Basic-Steps)***
+***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend)***

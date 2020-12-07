@@ -139,3 +139,8 @@
   ![https://telegra.ph/file/bd58997e71df81d3eb494.png](https://telegra.ph/file/bd58997e71df81d3eb494.png)
 
   * The last `****.workers.dev` thing you get is your G-Index address, example `https://g-d.rive.workers.dev`
+
+<br>
+
+  ***[Go Back](https://github.com/tks18/gindex-v4/wiki/configuring-variables-for-backend)***<br>
+  ***[Go to Next Page](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend)***
