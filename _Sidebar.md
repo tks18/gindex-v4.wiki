@@ -43,3 +43,5 @@
   * [Details to be Filled](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#details-required-to-be-filled-in-worker-code)
   * [Deploy the Code](https://github.com/tks18/gindex-v4/wiki/Deploy-Frontend#deploy-the-code)
 * [Other Customizations to Worker code](https://github.com/tks18/gindex-v4/wiki/Other-Options-for-Worker)
+* [Get a Custom Domain](https://github.com/tks18/gindex-v4/wiki/Get-Custom-Domain)
+  * [Free Domain in Freenom](https://github.com/tks18/gindex-v4/wiki/Get-Custom-Domain#how-to-get-a-freenom-domain-)
