@@ -1,7 +1,6 @@
 ### Welcome to the G-Index Wiki
 ***by [Shan.tk](https://github.com/tks18)***
 
-*Currently Under Construction*🚧.*Please Wait for Some Days for Full Wiki*
 ___
 #### Credits Section
 *Design - ***[Aicirou](https://github.com/Aicirou)****<br>
